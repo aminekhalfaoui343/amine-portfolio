@@ -79,6 +79,7 @@ export const projects: Project[] = [
       "Cluster troubleshooting and management",
     ],
     image: "/images/projects/fleetman-kubernetes.jpg",
+    github: "https://github.com/aminekhalfaoui343/fleetman-kubernetes-cicd.git",
     featured: true,
   },
   {
