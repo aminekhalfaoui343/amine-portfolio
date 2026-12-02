@@ -3,11 +3,10 @@ import Link from "next/link";
 import {
   ArrowUpRight,
   ExternalLink,
-  Layers3,
 } from "lucide-react";
 
 import Image from "next/image";
-import { FaGithub} from "react-icons/fa";
+import { SiGithub } from "@icons-pack/react-simple-icons";
 
 import { projects } from "@/data/projects";
 
@@ -110,7 +109,7 @@ export default function Projects() {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-2 text-sm font-semibold text-foreground transition-colors hover:text-primary"
                     >
-                      <FaGithub size={18} />
+                      <SiGithub size={18} aria-hidden="true" />
                       Source Code
                       <ArrowUpRight size={15} />
                     </Link>

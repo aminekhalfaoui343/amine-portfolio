@@ -68,7 +68,7 @@ export default function About() {
           </h2>
 
           <p className="text-base leading-8 text-muted sm:text-lg">
-            I'm a final-year Computer Science Engineering student
+            I&apos;m a final-year Computer Science Engineering student
             specializing in Cloud Computing, passionate about
             building reliable, scalable, and automated infrastructure.
             My interests focus on Cloud Engineering, DevOps,

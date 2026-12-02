@@ -38,7 +38,7 @@ I'm currently looking for a **Final-Year Project (PFE) Internship for 2027** in 
 | Tailwind CSS 4 | Styling and responsive design |
 | next-themes | Theme management |
 | Lucide React | Interface icons |
-| React Icons | Social and brand icons |
+| `@icons-pack/react-simple-icons` | Available technology and GitHub brand icons |
 
 ## 📂 Project Structure
 
@@ -52,6 +52,7 @@ amine-portfolio/
 │   ├── layout/
 │   │   ├── navbar.tsx
 │   │   └── footer.tsx
+│   ├── providers.tsx
 │   ├── sections/
 │   │   ├── hero.tsx
 │   │   ├── about.tsx
@@ -60,16 +61,17 @@ amine-portfolio/
 │   │   ├── experience.tsx
 │   │   └── contact.tsx
 │   ├── ui/
+│   │   ├── linkedin-icon.tsx
 │   │   └── theme-toggle.tsx
-│   └── providers.tsx
 ├── data/
 │   ├── projects.ts
 │   ├── skills.ts
 │   └── experience.ts
 ├── public/
 │   ├── images/
+│   │   ├── profile.jpg
 │   │   └── projects/
-│   └── cv.pdf
+│   └── Khalfaoui_Amine_CV_Cloud_DevOps_LLM_Platform.pdf
 ├── package.json
 └── README.md
 ```

@@ -1,3 +1,4 @@
+
 import {
   ArrowDown,
   ArrowRight,
@@ -5,7 +6,8 @@ import {
   Mail,
 } from "lucide-react";
 
-import { FaGithub, FaLinkedin } from "react-icons/fa";
+import { SiGithub } from "@icons-pack/react-simple-icons";
+import LinkedInIcon from "@/components/ui/linkedin-icon";
 import Image from "next/image";
 
 const technologies = [
@@ -27,10 +29,8 @@ export default function Hero() {
       <div className="pointer-events-none absolute -right-40 -top-40 h-96 w-96 rounded-full bg-primary/10 blur-3xl" />
 
       <div className="relative mx-auto grid w-full max-w-7xl items-center gap-16 lg:grid-cols-2">
-
         {/* Left: Introduction */}
         <div className="space-y-8">
-
           {/* Availability badge */}
           <div className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-4 py-2">
             <span className="h-2 w-2 rounded-full bg-green-500" />
@@ -42,7 +42,7 @@ export default function Hero() {
           {/* Main heading */}
           <div className="space-y-3">
             <p className="text-lg font-medium text-muted">
-              Hello, I'm
+              Hello, I&apos;m
             </p>
 
             <h1 className="text-4xl font-bold tracking-tight text-foreground sm:text-5xl lg:text-6xl">
@@ -106,7 +106,7 @@ export default function Hero() {
               aria-label="GitHub"
               className="text-muted transition-colors hover:text-primary"
             >
-              <FaGithub size={22} />
+              <SiGithub size={22} aria-hidden="true" />
             </a>
 
             <a
@@ -116,7 +116,7 @@ export default function Hero() {
               aria-label="LinkedIn"
               className="text-muted transition-colors hover:text-primary"
             >
-              <FaLinkedin size={22} />
+              <LinkedInIcon size={22} />
             </a>
 
             <a
@@ -129,7 +129,6 @@ export default function Hero() {
           </div>
         </div>
 
-        
         {/* Right: Professional portrait */}
         <div className="relative flex justify-center lg:justify-end">
           {/* Background decoration */}
@@ -137,7 +136,6 @@ export default function Hero() {
 
           {/* Image container */}
           <div className="relative aspect-square w-full max-w-[420px] overflow-hidden rounded-3xl border border-border bg-surface shadow-2xl shadow-primary/10">
-
             <Image
               src="/images/profile.jpg"
               alt="Portrait of Amine Khalfaoui"
@@ -164,8 +162,6 @@ export default function Hero() {
           {/* Decorative corner */}
           <div className="absolute -bottom-4 -right-4 -z-10 h-32 w-32 rounded-3xl border border-primary/30" />
         </div>
-
-
       </div>
 
       {/* Scroll indicator */}
