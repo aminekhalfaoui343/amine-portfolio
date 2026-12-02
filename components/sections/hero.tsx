@@ -84,7 +84,7 @@ export default function Hero() {
             </a>
 
             <a
-              href="/cv.pdf"
+              href="/Khalfaoui_Amine_CV_Cloud_DevOps_LLM_Platform.pdf"
               download
               className="inline-flex items-center gap-2 rounded-lg border border-border bg-surface px-6 py-3 font-semibold text-foreground transition-colors hover:border-primary hover:text-primary"
             >
